@@ -1,0 +1,144 @@
+@import 'tailwindcss';
+
+:root {
+	font-synthesis: none;
+	text-rendering: optimizeLegibility;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+:root.text-scale-large {
+	font-size: 18px;
+}
+
+@media (min-width: 768px) {
+	:root.text-scale-large {
+		font-size: 19px;
+	}
+}
+
+:root.reduce-motion *,
+:root.reduce-motion *::before,
+:root.reduce-motion *::after {
+	animation-duration: 0s !important;
+	animation-iteration-count: 1 !important;
+	transition-duration: 0s !important;
+	scroll-behavior: auto;
+}
+
+::selection {
+	@apply text-white bg-green-600;
+}
+
+/* Add this class */
+.grayscale {
+	filter: grayscale(100%);
+}
+
+/* Optional: add smooth transition */
+body,
+#root {
+	transition: filter 0.3s ease;
+}
+
+video {
+	object-fit: cover;
+	pointer-events: none;
+	user-select: none;
+	-webkit-touch-callout: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+	display: none;
+}
+
+.hide-scrollbar {
+	-ms-overflow-style: none;
+	scrollbar-width: none;
+}
+
+.nav-link {
+	@apply select-none cursor-pointer
+    font-semibold text-base text-white
+    transition-all duration-300 ease-in-out
+    hover:text-green-600;
+}
+
+.nav-link-inverted {
+	@apply select-none cursor-pointer
+    font-semibold text-base text-green-700
+    transition-all duration-300 ease-in-out
+    hover:text-green-800;
+}
+
+.btn-primary {
+	@apply select-none cursor-pointer
+    px-6 py-3
+    inline-flex items-center justify-center gap-2
+    font-semibold text-white bg-green-600 rounded-lg
+    shadow-[0_4px_0_#14532d]
+    hover:bg-green-700
+    active:translate-y-1 active:shadow-[0_2px_0_#14532d]
+    transition-all duration-200 ease-in-out;
+}
+
+.btn-white {
+	@apply select-none cursor-pointer 
+    px-6 py-3
+    inline-flex items-center justify-center gap-2 
+    font-semibold text-green-700 text-center bg-white rounded-lg 
+	shadow-[0_4px_0_#d1d5db]
+	hover:bg-gray-200
+	active:translate-y-1 active:shadow-[0_2px_0_#d1d5db] 
+	transition-all duration-200 ease-in-out
+    disabled:opacity-50;
+}
+
+.btn-black {
+	@apply select-none cursor-pointer 
+    px-6 py-3
+    inline-flex items-center justify-center gap-2 
+    font-semibold text-white text-center bg-gray-800 rounded-lg 
+	shadow-[0_4px_0_#4b5563]
+	hover:bg-gray-700
+	active:translate-y-1 active:shadow-[0_2px_0_#4b5563] 
+	transition-all duration-200 ease-in-out
+    disabled:opacity-50;
+}
+
+.btn-red {
+	@apply select-none cursor-pointer 
+    px-6 py-3
+    inline-flex items-center justify-center gap-2 
+    font-semibold text-white text-center bg-red-600 rounded-lg 
+	shadow-[0_4px_0_#991b1b]
+	hover:bg-red-700
+	active:translate-y-1 active:shadow-[0_2px_0_#991b1b] 
+	transition-all duration-200 ease-in-out
+    disabled:opacity-50;
+}
+
+.text-input {
+	@apply w-full px-4 py-3
+    bg-white rounded-lg border border-gray-300 
+    transition-all duration-300 ease-in-out 
+    focus:outline-none focus:ring-2 focus:ring-green-600;
+}
+
+.select-input {
+	@apply select-none cursor-pointer appearance-none 
+    w-full px-4 py-3
+    bg-white rounded-lg border border-gray-300
+    transition-all duration-300 ease-in-out
+    focus:outline-none focus:ring-2 focus:ring-green-600;
+}
+
+input[type='number']::-webkit-outer-spin-button,
+input[type='number']::-webkit-inner-spin-button {
+	-webkit-appearance: none;
+	margin: 0;
+}
+
+input[type='number'] {
+	-moz-appearance: textfield;
+}

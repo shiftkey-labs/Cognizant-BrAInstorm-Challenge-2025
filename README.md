@@ -1,5 +1,8 @@
 # Cognizant BrAInstorm Challenge 2025
 
+## Live Demo
+https://cognizant-brainstorm-challenge.web.app/chatbot
+
 ## Event Overview
 The Cognizant BrAInstorm Challenge brings together students from diverse disciplines to explore how artificial intelligence can drive sustainable change. Over one high-energy weekend, teams collaborate with Cognizant mentors to imagine, design, and prototype AI solutions that align with key United Nations Sustainable Development Goals (UN SDGs). Keep your code, slides, and documentation in this repo so judges and mentors can quickly understand your impact story.
 
